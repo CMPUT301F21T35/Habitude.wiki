@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301F21T35/Habitude/blob/main/doc/part3_CRC%20card/CRC%20card.pdf)
