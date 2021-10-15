@@ -10,3 +10,6 @@
 ## Storyboard without arrows
   * ![](https://github.com/CMPUT301F21T35/Habitude/blob/825ee241e0298f28c9a13fe41953091286032ed6/doc/Part2_Stroyboard/Storyboard.png)
 
+## Storyboard with comments 
+  * [Click here to view Storyboard with comments](https://github.com/CMPUT301F21T35/Habitude/blob/80223d440891b1d84a392d41eeae408b51daec9b/doc/Part2_Storyboard/Storyboard%20with%20comments.pdf)
+
