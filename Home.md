@@ -9,3 +9,9 @@ Welcome to the Habitude wiki!
 |Joseph Chaumont|chaumont|chaumont-arch|
 |Cheng Yao|cyao1|woshiyc123|
 |Mengju Liao|mengju|mengjuL991|
+
+# Meeting
+|Time|Meeting Details|Duration|
+|:-:|:-:|:-:|
+|2021-10-27|Go over everyone's work through discord voice channel|40 mins|
+
