@@ -14,4 +14,5 @@ Welcome to the Habitude wiki!
 |Time|Meeting Details|Duration|
 |:-:|:-:|:-:|
 |2021-10-27|Go over everyone's work through discord voice channel|40 mins|
+|2021-11-04|Go over merges to main, create UML diagram together|2 hours|
 
