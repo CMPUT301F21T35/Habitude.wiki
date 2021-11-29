@@ -1,0 +1,2 @@
+## Updated UML graph
+* [Click here to view the UML, remember to download it to get a clear view](https://github.com/CMPUT301F21T35/Habitude/blob/c2d6fc60b448dfaa1cff3181549fb51d7b27aa9c/doc/Habitude-UML-Part%204pdf.pdf)
